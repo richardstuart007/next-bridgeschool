@@ -14,9 +14,8 @@ npm run prettier
 # Check formatting
 npm run prettier:check
 
-# Development — three environments, each copies a different .env file
+# Development — two environments, each copies a different .env file
 npm run locallocal   # port 4030, local DB
-npm run localdev     # port 4031, dev DB
 npm run localprod    # port 4032, prod DB
 
 # Build / start
@@ -115,4 +114,4 @@ overrideClass='h-16 md:h-16 w-16 ...'
 Without `md:h-16`, the button will render correctly on mobile but collapse to 32px on iPad/desktop.
 
 ### Environment
-Three `.env` variants exist (`.env.locallocal`, `.env.localdev`, `.env.localprod`). The dev scripts copy the right one to `.env` before starting. Required variables: `POSTGRES_URL`, `AUTH_SECRET`, `GITHUB_CLIENT_ID/SECRET`, `GOOGLE_CLIENT_ID/SECRET`, `GUEST_*_EMAIL/PASSWORD`.
+Two `.env` variants exist (`.env.locallocal`, `.env.localprod`) — the former `localdev` environment no longer exists. The dev scripts copy the right one to `.env` before starting. Required variables: `POSTGRES_URL`, `AUTH_SECRET`, `GITHUB_CLIENT_ID/SECRET`, `GOOGLE_CLIENT_ID/SECRET`, `GUEST_*_EMAIL/PASSWORD`.
